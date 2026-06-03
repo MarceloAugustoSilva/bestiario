@@ -1,0 +1,47 @@
+name: bestiario_magico
+description: Um Bestiário de Criaturas Mágicas no estilo de um Grimório.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── Estado / Fontes ────────────────────────────────────────────────
+  provider: ^6.1.2
+  google_fonts: ^6.2.1
+
+  # ── Banco de dados (Firebase Cloud Firestore) ──────────────────────
+  firebase_core: ^3.0.0
+  cloud_firestore: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  # ── Fontes e assets locais comentados ─────────────────────────────
+  # As fontes são carregadas via google_fonts (internet).
+  # Para usar arquivos locais, crie as pastas abaixo e descomente:
+  #
+  #   assets/fonts/Eater-Regular.ttf
+  #   assets/fonts/IMFellEnglishSC-Regular.ttf
+  #   assets/images/parchment_texture.png
+  #   assets/images/creatures/   (uma imagem .png por criatura)
+  #
+  # fonts:
+  #   - family: Eater
+  #     fonts:
+  #       - asset: assets/fonts/Eater-Regular.ttf
+  #   - family: IMFellEnglishSC
+  #     fonts:
+  #       - asset: assets/fonts/IMFellEnglishSC-Regular.ttf
+  #
+  assets:
+    - assets/images/creatures/
