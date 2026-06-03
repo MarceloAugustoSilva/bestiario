@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "634428910947",
+    "project_id": "bestiario-magico",
+    "storage_bucket": "bestiario-magico.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634428910947:android:acd7f30edc338be323f756",
+        "android_client_info": {
+          "package_name": "com.example.bestiario_magico"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASnUC-ioSjOlhXZZR9S5xuS5_Dgrx2kio"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
